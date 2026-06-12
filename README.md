@@ -14,7 +14,16 @@ Sistema desenvolvido em COBOL e JCL para processamento diário de transações b
 ```
 projeto5/
 ├── IMAGENS/      # Prints de evidência da execução no TSO
-
+    Restante dos arquivos
+   ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓
+CLIENTES.TXT
+CLIENTES_ATUALIZ.TXT
+ERROS.TXT
+PROJ5JCL.jchimento de Texto
+PROJETO:clb65 bytes
+README.md
+RELATORIO.TXT
+TRNSCOES.TXT
 ```
 
 ---
