@@ -13,11 +13,8 @@ Sistema desenvolvido em COBOL e JCL para processamento diário de transações b
 
 ```
 projeto5/
-├── assets/      # Prints de evidência da execução no TSO
-├── input/       # Arquivos de entrada (CLIENTES.TXT, TRNSCOES.TXT)
-├── jcl/         # PROJ5JCL.jcl
-├── output/      # Arquivos de saída (CLIENTES_ATUALIZ.TXT, ERROS.TXT, RELATORIO.TXT)
-└── src/         # Fonte COBOL (PROCTAN.cbl)
+├── IMAGENS/      # Prints de evidência da execução no TSO
+
 ```
 
 ---
